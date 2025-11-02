@@ -1,0 +1,2 @@
+"use strict";document.addEventListener("click",function(t){var e=document.querySelector(".wall"),i=document.querySelector(".spider");if(e.contains(t.target)){var n=e.getBoundingClientRect(),c=t.clientX-n.left-e.clientLeft,l=t.clientY-n.top-e.clientTop,o=i.offsetWidth,a=i.offsetHeight,s=e.clientWidth,r=e.clientHeight,d=c-o/2,f=l-a/2;d=Math.max(0,Math.min(d,s-o)),f=Math.max(0,Math.min(f,r-a)),i.style.position="absolute",i.style.left="".concat(d,"px"),i.style.top="".concat(f,"px")}});
+//# sourceMappingURL=js_task-move-spider-DOM.e4703e84.js.map
